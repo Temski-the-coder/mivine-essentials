@@ -3,7 +3,7 @@ import { useState } from "react";
 import { PaystackButton } from "react-paystack";
 
 const PayStackButton = ({ amount, onSuccess, onError }:{ amount :number; onSuccess?:(details)=> void ; onError?:()=> void}) => {
-  const publicKey = "pk_test_0bc3675bc484ff83d2fbd04c3a40124bbfeed512"; // Your Test Public Key
+  const publicKey = import.meta.env.VITE_PAYSTACK_PUBLIC_KEY; // Your Test Public Key
   const [name] = useState("");
      const config = {
     reference: (new Date()).getTime().toString(),
